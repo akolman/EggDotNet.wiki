@@ -3,12 +3,12 @@ The `EggFile` and `EggArchive` classes are similar in design to the [`ZipFile`](
 
 ### Extract from file on disk to directory
 ```
-EggFile.ExtractToDirectory("someEggFile.egg", @"C:\outputDirectory");
+EggFile.ExtractToDirectory(@"someEggFile.egg", @"C:\outputDirectory");
 ```
 
 ### Open an an EGG archive and use a `StreamReader` to extract all text from "myFile.txt"
 ```
-using var archive = new EggArchive("someEggFile.egg");
+using var archive = new EggArchive(@"someEggFile.egg");
 using var myFileStream = archive.Entries.Single(e => e.Name == "myFile.txt").Open();
 using var sr = new StreamReader(myFileStream);
 var text = sr.ReadToEnd();
