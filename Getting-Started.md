@@ -1,5 +1,5 @@
 
-The `EggFile` and `EggArchive` classes are similar in design to the [`ZipFile`](https://learn.microsoft.com/en-us/dotnet/api/system.io.compression.zipfile?view=net-8.0) and [`ZipArchive`](https://learn.microsoft.com/en-us/dotnet/api/system.io.compression.ziparchive?view=net-8.0) classes in .NET.  `EggFile` is a static class that provides utility functions for extracting EGG files.  `EggArchive` is an object class that provides access to the EGG file and its entities.
+The `EggFile` and `EggArchive` classes are similar in design to the [`ZipFile`](https://learn.microsoft.com/en-us/dotnet/api/system.io.compression.zipfile?view=net-8.0) and [`ZipArchive`](https://learn.microsoft.com/en-us/dotnet/api/system.io.compression.ziparchive?view=net-8.0) classes in .NET.  `EggFile` is a static class that provides utility functions for extracting EGG files.  `EggArchive` is an object class that provides access to the EGG file and its entities (a `List` of `EggArchiveEntry` items).
 
 ### Extract from file on disk to directory
 ```
