@@ -13,3 +13,7 @@ using var myFileStream = archive.Entries.Single(e => e.Name == "myFile.txt").Ope
 using var sr = new StreamReader(myFileStream);
 var text = sr.ReadToEnd();
 ```
+
+
+### Note
+netstandard2.1 package applies nullable where applicable.  Since nullable wasn't added until C# 8.0, and netstandard2.0 is only compatible with C#7.3, nullable params do not exist in netstandard2.0 release.
