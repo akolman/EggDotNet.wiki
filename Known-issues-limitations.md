@@ -1,5 +1,3 @@
 * Dummy headers: Dummy headers are not detected and may cause errors parsing and extracting if present
-* Solid compression: Solid-compressed archive not yet supported ([issue #3](https://github.com/akolman/EggDotNet/issues/3))
 * Encrypted filenames: Encrypted filenames not yet supported.  Need examples.
-* POSIX filesystem attributes: POSIX filesystem attributes not yet supported.  Need examples.
 * Global encryption (not sure how this one works - need examples)
